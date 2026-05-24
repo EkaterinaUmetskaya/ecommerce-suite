@@ -1,0 +1,48 @@
+{
+    "name": "ekaterina-umetskaya/flower-suite",
+    "description": "Laravel package for a flower shop: models, migrations, CRUD controllers, API, facades, middleware and tests.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ekaterina Umetskaya",
+            "email": "ekaterina.umetskaya@example.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/database": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "EkaterinaUmetskaya\\FlowerSuite\\": "src/",
+            "EkaterinaUmetskaya\\FlowerSuite\\Database\\Factories\\": "database/factories/",
+            "EkaterinaUmetskaya\\FlowerSuite\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "EkaterinaUmetskaya\\FlowerSuite\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "EkaterinaUmetskaya\\FlowerSuite\\FlowerSuiteServiceProvider"
+            ],
+            "aliases": {
+                "CurrencyRate": "EkaterinaUmetskaya\\FlowerSuite\\Facades\\CurrencyRate",
+                "DeliveryCost": "EkaterinaUmetskaya\\FlowerSuite\\Facades\\DeliveryCost"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
